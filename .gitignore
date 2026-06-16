@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.local
+.env.*
+*.db
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+build/
+dist/
+npm-debug.log*
+
+# Database / Storage / Data
+storage/
+*.tif
+*.tiff
+*.geojson
+*.parquet
+
+# IDE / System
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
