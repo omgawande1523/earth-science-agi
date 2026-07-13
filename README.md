@@ -93,3 +93,14 @@ docker-compose exec backend pytest tests/
    ```bash
    npm run dev
    ```
+
+## Deploying on Vercel
+
+The interactive Next.js frontend is optimized for deployment on Vercel. Because the frontend relies on simulated data logic inside the client browser, it runs independently of the backend out of the box.
+
+To deploy it:
+1. **Import the repository** into your Vercel account.
+2. In the **Configure Project** step, open the **Framework Preset** dropdown and select **Next.js** (if not auto-detected).
+3. Under **Root Directory**, set the path to `frontend`.
+4. Click **Deploy**. Vercel will build the frontend and serve it at a public `.vercel.app` domain.
+
